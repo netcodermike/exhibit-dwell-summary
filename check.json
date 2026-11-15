@@ -1,0 +1,23 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "visits": 4,
+    "exhibits": [
+      {
+        "name": "Maps",
+        "count": 1,
+        "median": 8,
+        "p90": 8
+      },
+      {
+        "name": "Waves",
+        "count": 3,
+        "median": 40,
+        "p90": 60
+      }
+    ]
+  }
+}
